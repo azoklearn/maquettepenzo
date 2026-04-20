@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Maison Penzo Automobiles — Dépôt-vente de véhicules de prestige</title>
+<meta name="description" content="Maison Penzo Automobiles — Dépôt-vente de véhicules de prestige en Suisse. Nous ne vendons pas des voitures, nous vendons leur histoire." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader__road">
+    <span class="loader__dash"></span>
+    <span class="loader__dash"></span>
+    <span class="loader__dash"></span>
+    <span class="loader__dash"></span>
+    <span class="loader__dash"></span>
+  </div>
+  <svg class="loader__car" viewBox="0 0 220 70" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M10 50 Q 20 48 35 47 L 55 30 Q 70 22 100 20 L 140 20 Q 170 22 190 38 L 208 44 Q 214 46 214 52 L 214 56 Q 214 58 212 58 L 10 58 Q 8 58 8 56 L 8 52 Q 8 50 10 50 Z" fill="#0a0a0a" stroke="#c9a84c" stroke-width="1"/>
+    <path d="M58 32 L 98 26 L 98 36 L 56 36 Z" fill="#1e1e1e" stroke="#c9a84c" stroke-width="0.6"/>
+    <path d="M102 26 L 138 26 Q 158 28 172 36 L 102 36 Z" fill="#1e1e1e" stroke="#c9a84c" stroke-width="0.6"/>
+    <circle cx="55" cy="58" r="11" fill="#0a0a0a" stroke="#c9a84c" stroke-width="1.2"/>
+    <circle cx="55" cy="58" r="4" fill="#c9a84c"/>
+    <circle cx="170" cy="58" r="11" fill="#0a0a0a" stroke="#c9a84c" stroke-width="1.2"/>
+    <circle cx="170" cy="58" r="4" fill="#c9a84c"/>
+  </svg>
+  <div class="loader__brand">
+    <span class="loader__main">MAISON PENZO</span>
+    <span class="loader__sub">AUTOMOBILES</span>
+  </div>
+  <div class="loader__bar"><span id="loaderBar"></span></div>
+  <div class="loader__pct" id="loaderPct">00</div>
+</div>
+
+<!-- SCROLL CAR (floating silhouette following scroll) -->
+<div class="scroll-car" id="scrollCar" aria-hidden="true">
+  <svg viewBox="0 0 220 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M10 50 Q 20 48 35 47 L 55 30 Q 70 22 100 20 L 140 20 Q 170 22 190 38 L 208 44 Q 214 46 214 52 L 214 56 Q 214 58 212 58 L 10 58 Q 8 58 8 56 L 8 52 Q 8 50 10 50 Z" stroke="currentColor" stroke-width="1.2"/>
+    <path d="M58 32 L 98 26 L 98 36 L 56 36 Z" stroke="currentColor" stroke-width="0.8"/>
+    <path d="M102 26 L 138 26 Q 158 28 172 36 L 102 36 Z" stroke="currentColor" stroke-width="0.8"/>
+    <circle cx="55" cy="58" r="10" stroke="currentColor" stroke-width="1.2"/>
+    <circle cx="170" cy="58" r="10" stroke="currentColor" stroke-width="1.2"/>
+  </svg>
+  <div class="scroll-car__trail"></div>
+</div>
+
+<!-- SCROLL PROGRESS -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- NAVIGATION -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#" class="nav__logo">
+      <span class="nav__logo-main">MAISON PENZO</span>
+      <span class="nav__logo-sub">AUTOMOBILES</span>
+    </a>
+    <nav class="nav__menu" id="navMenu">
+      <a href="#accueil">Accueil</a>
+      <a href="#concept">Notre Concept</a>
+      <a href="#vehicules">Véhicules</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="accueil">
+  <div class="hero__bg" style="background-image:url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=2400&q=80');"></div>
+  <div class="hero__overlay"></div>
+  <div class="hero__content">
+    <p class="hero__eyebrow">Dépôt-vente · Suisse</p>
+    <h1 class="hero__title">
+      Certaines voitures ne sont pas faites pour être vendues<span class="gold">…</span>
+    </h1>
+    <p class="hero__subtitle">Elles sont faites pour être révélées.</p>
+    <div class="hero__cta">
+      <a href="#vehicules" class="btn btn--gold">Découvrir nos véhicules</a>
+      <a href="#services" class="btn btn--ghost">Confier un véhicule</a>
+    </div>
+  </div>
+  <div class="hero__scroll">
+    <span>Défilez</span>
+    <div class="hero__scroll-line"></div>
+  </div>
+</section>
+
+<!-- CONCEPT -->
+<section class="concept" id="concept">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-kicker">Notre philosophie</p>
+      <h2 class="section-title">Une maison, pas un commerce.</h2>
+      <p class="section-lede">Inspirée des grandes maisons horlogères suisses, Maison Penzo traite chaque véhicule comme une pièce d'exception — avec le soin, la rigueur et la discrétion que mérite votre patrimoine automobile.</p>
+    </div>
+
+    <div class="pillars">
+      <article class="pillar reveal">
+        <div class="pillar__num">01</div>
+        <h3 class="pillar__title">Plus de visibilité</h3>
+        <p class="pillar__text">Nous mettons votre véhicule en lumière comme un produit d'exception — photographié en studio, scénarisé, exposé.</p>
+      </article>
+      <article class="pillar reveal">
+        <div class="pillar__num">02</div>
+        <h3 class="pillar__title">Plus d'impact</h3>
+        <p class="pillar__text">Chaque annonce est soignée, photographiée, rédigée avec soin. Un récit, pas une fiche technique.</p>
+      </article>
+      <article class="pillar reveal">
+        <div class="pillar__num">03</div>
+        <h3 class="pillar__title">Meilleur prix</h3>
+        <p class="pillar__text">Le dépôt-vente pour valoriser votre bien au maximum. Nous négocions pour vous, vous conservez la valeur.</p>
+      </article>
+    </div>
+
+    <blockquote class="quote reveal">
+      <p>« Chez Maison Penzo Automobiles, nous ne publions pas simplement des annonces. Nous mettons en valeur votre véhicule comme un produit d'exception. »</p>
+      <footer>— La Maison Penzo</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- VEHICULES -->
+<section class="vehicles" id="vehicules">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-kicker">Collection actuelle</p>
+      <h2 class="section-title">Véhicules en dépôt.</h2>
+      <p class="section-lede">Une sélection resserrée de pièces contemporaines. Chaque modèle fait l'objet d'une inspection et d'un reportage photographique exclusif.</p>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="chip chip--active" data-filter="all">Tous</button>
+      <button class="chip" data-filter="audi">Audi</button>
+      <button class="chip" data-filter="bmw">BMW</button>
+      <button class="chip" data-filter="porsche">Porsche</button>
+      <button class="chip" data-filter="mercedes">Mercedes</button>
+      <button class="chip" data-filter="lamborghini">Lamborghini</button>
+    </div>
+
+    <div class="bento" id="bento">
+      <!-- Card large -->
+      <article class="card card--lg reveal" data-brand="lamborghini">
+        <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=1600&q=80');"></div>
+        <div class="card__body">
+          <div class="card__brand">Lamborghini</div>
+          <h3 class="card__model">Huracán EVO</h3>
+          <ul class="card__meta">
+            <li>2022</li><li>8 400 km</li><li>Sur demande</li>
+          </ul>
+          <a href="#contact" class="card__link">En savoir plus <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="card reveal" data-brand="porsche">
+        <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80');"></div>
+        <div class="card__body">
+          <div class="card__brand">Porsche</div>
+          <h3 class="card__model">911 GT3</h3>
+          <ul class="card__meta"><li>2021</li><li>14 200 km</li><li>Sur demande</li></ul>
+          <a href="#contact" class="card__link">En savoir plus <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="card reveal" data-brand="audi">
+        <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=80');"></div>
+        <div class="card__body">
+          <div class="card__brand">Audi</div>
+          <h3 class="card__model">RS6 Avant Performance</h3>
+          <ul class="card__meta"><li>2023</li><li>12 900 km</li><li>Sur demande</li></ul>
+          <a href="#contact" class="card__link">En savoir plus <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="card card--lg reveal" data-brand="mercedes">
+        <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1600&q=80');"></div>
+        <div class="card__body">
+          <div class="card__brand">Mercedes-Benz</div>
+          <h3 class="card__model">AMG GT Black Series</h3>
+          <ul class="card__meta"><li>2022</li><li>5 100 km</li><li>Sur demande</li></ul>
+          <a href="#contact" class="card__link">En savoir plus <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="card reveal" data-brand="bmw">
+        <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80');"></div>
+        <div class="card__body">
+          <div class="card__brand">BMW</div>
+          <h3 class="card__model">M4 Competition</h3>
+          <ul class="card__meta"><li>2023</li><li>9 600 km</li><li>Sur demande</li></ul>
+          <a href="#contact" class="card__link">En savoir plus <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="card reveal" data-brand="audi">
+        <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1614026480209-cf0dd5561e15?auto=format&fit=crop&w=1200&q=80');"></div>
+        <div class="card__body">
+          <div class="card__brand">Audi</div>
+          <h3 class="card__model">R8 V10 Performance</h3>
+          <ul class="card__meta"><li>2021</li><li>18 300 km</li><li>Sur demande</li></ul>
+          <a href="#contact" class="card__link">En savoir plus <span>→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE BRANDS -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Porsche</span><span>·</span>
+    <span>Lamborghini</span><span>·</span>
+    <span>Ferrari</span><span>·</span>
+    <span>Audi</span><span>·</span>
+    <span>Mercedes-AMG</span><span>·</span>
+    <span>BMW M</span><span>·</span>
+    <span>Aston Martin</span><span>·</span>
+    <span>Bentley</span><span>·</span>
+    <span>Porsche</span><span>·</span>
+    <span>Lamborghini</span><span>·</span>
+    <span>Ferrari</span><span>·</span>
+    <span>Audi</span><span>·</span>
+    <span>Mercedes-AMG</span><span>·</span>
+    <span>BMW M</span><span>·</span>
+  </div>
+</section>
+
+<!-- SERVICES / DEPOT-VENTE -->
+<section class="services" id="services">
+  <div class="container services__grid">
+    <div class="services__left reveal">
+      <p class="section-kicker section-kicker--light">Dépôt-vente</p>
+      <h2 class="section-title section-title--light">Confiez-nous votre véhicule.</h2>
+      <p class="section-lede section-lede--light">Trois étapes. Aucune approximation. Une valorisation optimale, pensée pour protéger votre patrimoine et votre temps.</p>
+      <a href="#contact" class="btn btn--gold">Nous contacter</a>
+    </div>
+
+    <ol class="steps">
+      <li class="step reveal">
+        <div class="step__num">01</div>
+        <div class="step__body">
+          <h3>Premier contact</h3>
+          <p>Contactez-nous via DM Instagram ou notre formulaire. Nous convenons d'un rendez-vous en toute discrétion.</p>
+        </div>
+      </li>
+      <li class="step reveal">
+        <div class="step__num">02</div>
+        <div class="step__body">
+          <h3>Évaluation & studio</h3>
+          <p>Nous évaluons le véhicule, réalisons un reportage photographique professionnel et rédigeons son histoire.</p>
+        </div>
+      </li>
+      <li class="step reveal">
+        <div class="step__num">03</div>
+        <div class="step__body">
+          <h3>Vente orchestrée</h3>
+          <p>Nous gérons la diffusion, les acheteurs qualifiés, la négociation et la remise des clés. Vous encaissez.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container contact__grid">
+    <div class="contact__info reveal">
+      <p class="section-kicker">Prise de contact</p>
+      <h2 class="section-title">Parlons de votre véhicule.</h2>
+      <p class="section-lede">Disponible par DM Instagram ou via le formulaire ci-contre. Nous répondons sous 24 heures.</p>
+
+      <ul class="contact__list">
+        <li><span>Localisation</span><strong>Suisse</strong></li>
+        <li><span>Instagram</span><a href="https://instagram.com/maisonpenzo.auto" target="_blank" rel="noopener">@maisonpenzo.auto</a></li>
+        <li><span>Disponibilité</span><strong>Sur rendez-vous</strong></li>
+      </ul>
+    </div>
+
+    <form class="form reveal" onsubmit="event.preventDefault(); this.querySelector('.form__success').classList.add('is-visible');">
+      <div class="form__row">
+        <label><span>Nom complet</span><input type="text" required placeholder="Jean Dupont" /></label>
+      </div>
+      <div class="form__row form__row--2">
+        <label><span>Email</span><input type="email" required placeholder="vous@exemple.ch" /></label>
+        <label><span>Téléphone</span><input type="tel" placeholder="+41 ..." /></label>
+      </div>
+      <div class="form__row">
+        <label><span>Véhicule concerné</span><input type="text" placeholder="Marque, modèle, année" /></label>
+      </div>
+      <div class="form__row">
+        <label><span>Message</span><textarea rows="5" placeholder="Parlez-nous de votre projet..."></textarea></label>
+      </div>
+      <button type="submit" class="btn btn--dark">Envoyer ma demande</button>
+      <p class="form__success">Merci. Votre demande a bien été enregistrée.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <div class="nav__logo">
+        <span class="nav__logo-main">MAISON PENZO</span>
+        <span class="nav__logo-sub">AUTOMOBILES</span>
+      </div>
+      <p>Nous ne vendons pas des voitures. Nous vendons leur histoire.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Navigation</h4>
+      <a href="#accueil">Accueil</a>
+      <a href="#concept">Notre Concept</a>
+      <a href="#vehicules">Véhicules</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer__col">
+      <h4>Suivre</h4>
+      <a href="https://instagram.com/maisonpenzo.auto" target="_blank" rel="noopener">Instagram</a>
+      <a href="#contact">Prendre rendez-vous</a>
+    </div>
+  </div>
+  <div class="footer__base">
+    <span>Suisse · Dépôt-vente</span>
+    <span>© 2025 Maison Penzo Automobiles. Tous droits réservés.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
